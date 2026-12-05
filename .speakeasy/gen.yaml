@@ -31,7 +31,7 @@ generation:
     generateNewTests: false
     skipResponseBodyAssertions: false
 mcp-typescript:
-  version: 2.1.53
+  version: 2.1.54
   additionalDependencies:
     dependencies: {}
     devDependencies: {}
