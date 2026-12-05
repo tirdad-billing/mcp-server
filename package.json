@@ -1,6 +1,6 @@
 {
   "name": "@tirdad/mcp-server",
-  "version": "2.1.52",
+  "version": "2.1.53",
   "author": "Tirdad",
   "type": "module",
   "sideEffects": false,
